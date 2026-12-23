@@ -1,0 +1,7 @@
+inactivity_bucket,individual,corporate,subscription,total_customers,pct_of_buyers
+0-30 days (Active),18,23,26,67,12.01
+31-60 days (Warm),21,11,20,52,9.32
+61-90 days (At Risk),28,8,15,51,9.14
+91-150 days (Churned),50,22,17,89,15.95
+151-240 days (Churned),99,25,29,153,27.42
+241+ days (Churned),94,24,28,146,26.16

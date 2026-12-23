@@ -1,0 +1,5 @@
+region_name,purchasing_customers,churned_customers,at_risk_customers,active_customers,never_purchased,churn_rate_pct,avg_days_inactive_churned,churned_hist_revenue,churn_rate_rank
+North,134,104,9,21,12,77.61,204.3,239044.24,1
+West,142,100,14,28,11,70.42,210.3,206893.81,2
+East,94,63,12,19,9,67.02,221.9,122024.33,3
+South,188,121,16,51,10,64.36,215.4,306869.86,4

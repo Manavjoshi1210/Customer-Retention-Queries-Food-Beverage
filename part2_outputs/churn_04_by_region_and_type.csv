@@ -1,0 +1,13 @@
+region_name,customer_type,purchasing_customers,churned_customers,active_or_at_risk,churn_rate_pct,churned_hist_revenue,risk_rank
+West,Individual,79,67,12,84.81,61978.26,1
+North,Individual,71,58,13,81.69,55629.26,2
+East,Individual,50,39,11,78.0,31252.45,3
+North,Subscription,30,22,8,73.33,31853.32,4
+North,Corporate,33,24,9,72.73,151561.66,5
+South,Individual,110,79,31,71.82,67550.77,6
+South,Corporate,29,19,10,65.52,197009.2,7
+West,Corporate,29,16,13,55.17,115097.69,8
+East,Corporate,22,12,10,54.55,70294.87,9
+East,Subscription,22,12,10,54.55,20477.01,9
+West,Subscription,34,17,17,50.0,29817.86,11
+South,Subscription,49,23,26,46.94,42309.89,12

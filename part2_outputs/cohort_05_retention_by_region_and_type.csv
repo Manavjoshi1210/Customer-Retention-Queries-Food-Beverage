@@ -1,0 +1,13 @@
+region_name,customer_type,total_buyers,eligible_M1,M1_pct,M2_pct,eligible_M3,M3_pct,eligible_M6,M6_pct,M3_rank
+South,Subscription,49,48,64.6,53.2,41,39.0,28,21.4,1
+South,Corporate,29,29,58.6,25.0,26,38.5,22,27.3,2
+West,Corporate,29,29,69.0,46.4,26,30.8,13,15.4,3
+East,Subscription,22,22,40.9,22.7,17,29.4,11,9.1,4
+West,Subscription,34,34,64.7,54.5,28,28.6,19,21.1,5
+North,Subscription,30,30,46.7,40.0,29,13.8,17,11.8,6
+North,Corporate,33,33,42.4,21.9,30,13.3,16,12.5,7
+South,Individual,110,110,31.8,21.1,97,12.4,68,1.5,8
+East,Individual,50,50,44.0,14.3,45,11.1,35,0.0,9
+West,Individual,79,79,21.5,17.7,73,9.6,54,1.9,10
+East,Corporate,22,21,47.6,15.0,17,5.9,9,0.0,11
+North,Individual,71,71,22.5,22.9,66,4.5,45,0.0,12

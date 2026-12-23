@@ -1,0 +1,2 @@
+as_of_date,churn_cutoff_date,total_registered_customers,never_purchased_customers,purchasing_customers,churned_customers,at_risk_customers,active_customers,churn_rate_pct,churned_historical_revenue
+2026-12-20,2026-09-21,600,42,558,388,51,119,69.53,874832.24

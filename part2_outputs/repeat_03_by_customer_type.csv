@@ -1,0 +1,4 @@
+customer_type,purchasing_customers,repeat_customers,repeat_rate_pct,avg_orders_per_buyer,avg_days_between_orders,avg_order_value,avg_revenue_per_buyer,repeat_revenue_share_pct
+Subscription,135,112,82.96,5.78,13.1,389.5,2250.43,96.95
+Corporate,113,89,78.76,4.22,18.6,2148.3,9068.5,95.32
+Individual,310,165,53.23,2.08,29.8,490.21,1021.54,77.83

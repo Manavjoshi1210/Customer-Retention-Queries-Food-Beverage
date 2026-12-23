@@ -1,0 +1,4 @@
+customer_type,total_buyers,M0_pct,M1_pct,M2_pct,M3_pct,M4_pct,M5_pct,M6_pct
+Subscription,135,100.0,56.7,45.5,28.7,26.3,19.5,17.3
+Corporate,113,100.0,54.5,27.8,23.2,22.1,19.2,16.7
+Individual,310,100.0,29.0,19.5,9.6,4.5,4.7,1.0

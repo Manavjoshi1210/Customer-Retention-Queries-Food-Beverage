@@ -1,0 +1,5 @@
+region_name,purchasing_customers,repeat_customers,repeat_rate_pct,avg_orders_per_buyer,avg_days_between_orders,avg_order_value,avg_revenue_per_buyer,repeat_revenue_share_pct,repeat_rate_rank
+South,188,134,71.28,3.93,22.9,808.51,3178.15,94.9,1
+West,142,91,64.08,3.67,20.5,898.54,3296.74,92.7,2
+North,134,85,63.43,2.93,21.6,948.8,2775.61,90.39,3
+East,94,56,59.57,2.67,22.3,827.35,2209.19,86.96,4

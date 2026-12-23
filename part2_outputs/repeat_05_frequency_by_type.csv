@@ -1,0 +1,6 @@
+freq_bucket,individual,corporate,subscription,total_buyers,pct_of_buyers
+1 Order (One-time),145,24,23,192,34.41
+2 Orders,73,22,16,111,19.89
+3-4 Orders,73,32,35,140,25.09
+5-9 Orders,19,21,37,77,13.8
+10+ Orders (Power Buyer),0,14,24,38,6.81

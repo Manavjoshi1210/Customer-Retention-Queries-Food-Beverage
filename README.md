@@ -1,25 +1,31 @@
 # Customer Retention Queries — Food & Beverage
 
-SQL database setup and data-loading deliverables (**Stage 1**) for a **12-outlet cloud-kitchen network**, designed to support **Stage 2** customer retention analytics (cohort retention, churn, and repeat-purchase analysis segmented by **region** and **customer type**).
+SQL database setup (**Part 1**) and customer retention analytics (**Part 2**) for a **12-outlet cloud-kitchen network**, including churn, repeat-purchase, and cohort retention analysis segmented by **region** and **customer type**.
 
 ## Project Structure
 
 ```text
 .
-├── cloud_kitchen.db              # Populated SQLite 3.45.1 database
-├── build_database.py             # Reproducible dataset generator, loader & verifier
-├── schema_diagram.md             # Mermaid ER diagram, constraints & verification summary
-├── verification_results.txt      # Saved output from 04_verify_data.sql
+├── cloud_kitchen.db                  # Populated SQLite 3.45.1 database
+├── build_database.py                 # Part 1: dataset generator, loader & verifier
+├── run_part2_analysis.py             # Part 2: executes all 19 analytical SQL queries
+├── schema_diagram.md                 # Mermaid ER diagram, constraints & verification summary
+├── verification_results.txt          # Saved output from 04_verify_data.sql
+├── part2_query_results.md            # Part 2: formatted tables, insights & business answers
 ├── data/
-│   ├── regions.csv               # 4 operating regions
-│   ├── outlets.csv               # 12 cloud-kitchen outlets (3 per region)
-│   ├── customers.csv             # 600 customers (Individual / Corporate / Subscription)
-│   └── orders.csv                # 2,147 orders across 2026-01-02 to 2026-12-20
+│   ├── regions.csv                   # 4 operating regions
+│   ├── outlets.csv                   # 12 cloud-kitchen outlets (3 per region)
+│   ├── customers.csv                 # 600 customers (Individual / Corporate / Subscription)
+│   └── orders.csv                    # 2,147 orders across 2026-01-02 to 2026-12-20
+├── part2_outputs/                    # Exported CSV output tables for all Part 2 queries
 └── sql/
-    ├── 01_create_database.sql    # CREATE DATABASE cloud_kitchen (+ dialect notes)
-    ├── 02_create_tables.sql      # DDL with PKs, FKs, CHECK constraints & indexes
-    ├── 03_load_data.sql          # Full SQL INSERT script (FK-safe order)
-    └── 04_verify_data.sql        # Integrity, null, consistency & summary checks
+    ├── 01_create_database.sql        # CREATE DATABASE cloud_kitchen (+ dialect notes)
+    ├── 02_create_tables.sql          # DDL with PKs, FKs, CHECK constraints & indexes
+    ├── 03_load_data.sql              # Full SQL INSERT script (FK-safe order)
+    ├── 04_verify_data.sql            # Integrity, null, consistency & summary checks
+    ├── 05_churn_analysis.sql         # Part 2: 90-day churn queries (6 queries)
+    ├── 06_repeat_purchase_analysis.sql # Part 2: repeat purchase queries (6 queries)
+    └── 07_cohort_retention_analysis.sql # Part 2: cohort retention queries (7 queries)
 ```
 
 ## Database Summary
@@ -35,7 +41,8 @@ SQL database setup and data-loading deliverables (**Stage 1**) for a **12-outlet
 ## Rebuild & Verify Locally
 
 ```bash
-python build_database.py
+python build_database.py       # Part 1: rebuild DB & verify integrity
+python run_part2_analysis.py   # Part 2: run 19 retention SQL queries & export CSVs
 ```
 
 Or run the SQL scripts directly in SQLite:

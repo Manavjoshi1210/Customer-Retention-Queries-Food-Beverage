@@ -1,0 +1,4 @@
+customer_type,purchasing_customers,churned_customers,at_risk_customers,active_customers,never_purchased,churn_rate_pct,avg_days_inactive_churned,churned_hist_revenue
+Individual,310,243,28,39,31,78.39,216.8,216410.74
+Corporate,113,71,8,34,7,62.83,197.3,533963.42
+Subscription,135,74,15,46,4,54.81,211.1,124458.08
